@@ -1,0 +1,21 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 4cf281cd778143444b6ff418be13b44c, type: 3}
+  m_Name: stage01
+  m_EditorClassIdentifier: 
+  filename: stage01
+  enemyPrefabs:
+  - {fileID: -70591649389940281, guid: 7b750055981476d45b7bf4ace65f315f, type: 3}
+  - {fileID: 3412631931036039701, guid: c9acebb159859814ebc1453e780b8c90, type: 3}
+  - {fileID: 8383065613125564502, guid: f3ca4360aa3a75442a3668c0aed46d3c, type: 3}
+  - {fileID: 6168107593639714675, guid: bf3d69236e59ce04a8dff688634d5930, type: 3}
+  - {fileID: 2255185957400847027, guid: 4d29b091b9ac32843bf2a8c1ebfb4dfa, type: 3}
